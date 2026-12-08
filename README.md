@@ -51,7 +51,7 @@ The architecture involved the following major components:
 
 <!-- Save your architecture diagram as images/architecture.png -->
 
-![OpenShift Air-Gapped Deployment Architecture](images/architecture.png)
+![OpenShift Air-Gapped Deployment Architecture](architecture.jpeg)
 
 *Figure 1: High-level architecture of the OpenShift air-gapped deployment.*
 
