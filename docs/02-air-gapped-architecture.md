@@ -12,7 +12,7 @@ This approach allows the cluster to use the required container images while main
 
 The following diagram illustrates the image-mirroring and disconnected cluster update workflow.
 
-![Air-Gapped Image Mirroring Architecture](../images/architecture.jpeg)
+![Air-Gapped Image Mirroring Architecture](../architecture.jpeg)
 
 The architecture can be divided into three main components:
 
